@@ -1,0 +1,22 @@
+[ {
+  "id" : 1,
+  "name" : "Python Basics",
+  "description" : "Python fundamentals",
+  "status" : "Not Started",
+  "target_date" : "2027-02-01",
+  "created_at" : "2026-12-11T10:00:00"
+}, {
+  "id" : 2,
+  "name" : "Machine Learning",
+  "description" : "ML fundamentals",
+  "status" : "In Progress",
+  "target_date" : "2027-03-01",
+  "created_at" : "2026-12-11T10:05:00"
+}, {
+  "id" : 3,
+  "name" : "Advanced Python",
+  "description" : "Advanced Python techniques",
+  "status" : "Completed",
+  "target_date" : "2027-04-01",
+  "created_at" : "2026-12-11T10:10:00"
+} ]
