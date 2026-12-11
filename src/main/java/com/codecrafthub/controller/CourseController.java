@@ -1,6 +1,7 @@
 
 package com.codecrafthub.controller;
 
+import org.springframework.web.bind.annotation.CrossOrigin;
 import com.codecrafthub.model.Course;
 import com.codecrafthub.service.CourseService;
 import org.springframework.http.HttpStatus;
@@ -11,6 +12,7 @@ import java.util.LinkedHashMap;
 import java.util.List;
 import java.util.Map;
 
+@CrossOrigin(origins = "http://localhost:3000")
 @RestController
 @RequestMapping("/api/courses")
 public class CourseController {
